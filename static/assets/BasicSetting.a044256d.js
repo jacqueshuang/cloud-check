@@ -1,0 +1,1 @@
+import"./BasicSetting.vue_vue_type_script_setup_true_lang.511a747b.js";import{_ as t}from"./BasicSetting.vue_vue_type_script_setup_true_lang.511a747b.js";import"./index.fb4f100d.js";export{t as default};
